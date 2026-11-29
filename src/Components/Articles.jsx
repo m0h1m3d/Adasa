@@ -5,7 +5,6 @@ import data from '../../posts.json'
 
 export default function Articles() {
     const mainPosts = data.posts.slice(0,3);
-    console.log(mainPosts);
     
   return (
     <div className="py-24 bg-[#0a0a0a] relative overflow-hidden">
