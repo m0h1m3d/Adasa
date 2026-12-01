@@ -4,15 +4,15 @@ import Pill from "./Pill";
 
 export default function Hero() {
   return (
-    <div className="relative isolate min-h-screen bg-[#0a0a0a]/95 max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+    <div className="relative isolate min-h-screen bg-[#0a0a0a]/99 max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
       <div
         className="absolute inset-0 -z-10 
         bg-[linear-gradient(rgba(38,38,38,0.5)_1px,transparent_1px),linear-gradient(90deg,rgba(38,38,38,0.5)_1px,transparent_1px)] 
         bg-size-[60px_60px]"
       />
 
-      <div className="relative z-10 flex flex-col items-center text-white text-center">
-        <Pill text={'مرحبا بك في عدسة'}/>
+      <div className="relative z-10 flex flex-col items-center text-white text-center pt-10">
+        <Pill text={"مرحبا بك في عدسة"} />
 
         <h1 className=" mb-10 text-7xl leading-tight">
           اكتشف <span className="text-orange-400">فن</span>
@@ -22,9 +22,9 @@ export default function Hero() {
           انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.
         </p>
         <div className="flex justify-between">
-          <div class="flex flex-col sm:flex-row justify-center gap-4 mb-16">
+          <div className="flex flex-col sm:flex-row justify-center gap-4 mb-16">
             <Link
-              class="btn-primary inline-flex items-center justify-center gap-2 group hover:-translate-y-1 transition-all bg-linear-to-r from-orange-500 to-orange-600 px-5 py-2.5 rounded-full"
+              className="btn-primary inline-flex items-center justify-center gap-2 group hover:-translate-y-1 transition-all bg-linear-to-r from-orange-500 to-orange-600 px-5 py-2.5 rounded-full"
               to="/blog"
               data-discover="true"
             >
@@ -32,7 +32,7 @@ export default function Hero() {
               <i className="fa-solid fa-arrow-left group-hover:-translate-x-1 transition-all"></i>
             </Link>
             <Link
-              class="btn-secondary inline-flex items-center justify-center gap-2 hover:border-orange-500 transition-all border-[0.1px] border-neutral-500 hover:text-orange-500 px-5 py-2.5 rounded-full"
+              className="btn-secondary inline-flex items-center justify-center gap-2 hover:border-orange-500 transition-all border-[0.1px] border-neutral-500 hover:text-orange-500 px-5 py-2.5 rounded-full"
               to="/about"
               data-discover="true"
             >

@@ -6,7 +6,6 @@ export default function CategoryPreview({icon, title, num}) {
       className="group relative block p-6 rounded-2xl bg-[#161616] border border-[#262626] overflow-hidden hover:border-orange-500/30 transition-all duration-500 hover:-translate-y-1"
       to="/blog?category=إضاءة"
       data-discover="true"
-    //   style="animation-delay: 0ms;"
     >
       <div className="absolute inset-0 bg-linear-to-br from-orange-500 to-yellow-500 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
       <div className="relative z-10">

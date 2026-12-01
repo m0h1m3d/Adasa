@@ -5,15 +5,16 @@ import data from '../../posts.json'
 
 export default function Articles() {
     const mainPosts = data.posts.slice(0,3);
-    
+      console.log(mainPosts[0].slug);
+      
   return (
     <div className="py-24 bg-[#0a0a0a] relative overflow-hidden">
-      <div class="absolute top-0 right-0 w-full h-full bg-linear-to-l from-orange-500/5 to-transparent"></div>
+      <div className="absolute top-0 right-0 w-full h-full bg-linear-to-l from-orange-500/5 to-transparent"></div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
           <div>
-            <Pill text={"مميز"} width={'30'} />
+            <Pill text={"مميز"}/>
             <h1 className="text-white text-6xl mb-5">مقالات مختارة</h1>
             <p className="text-neutral-500">محتوى منتقى لبدء رحلة تعلمك</p>
           </div>
@@ -28,7 +29,7 @@ export default function Articles() {
       </div>
 
       <div className="space-y-6">
-        {mainPosts.map(post => <Article img={post.image} author={post.author.name} avatar={post.author.avatar} cat={post.category} date={post.date} title={post.title} readTime={post.readTime} excerpt={post.excerpt}/>)}
+        {mainPosts.map(post => <Article link={post.slug} img={post.image} author={post.author.name} avatar={post.author.avatar} cat={post.category} date={post.date} title={post.title} readTime={post.readTime} excerpt={post.excerpt}/>)}
       </div>
     </div>
   );

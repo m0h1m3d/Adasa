@@ -5,7 +5,6 @@ import LatestArticle from "./LatestArticle";
 
 export default function Latest() {
     const mainPosts = data.posts.slice(3,6);
-    console.log(mainPosts);
     
   return (
     <div className="py-24 bg-[#0a0a0a] relative overflow-hidden">
@@ -13,7 +12,7 @@ export default function Latest() {
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-4">
           <div>
-            <Pill text={'الأحداث'} width={'30'}/>
+            <Pill text={'الأحداث'}/>
             <h2 className="text-6xl text-white mb-5">أحدث المقالات</h2>
             <p className="text-neutral-500 max-w-lg">محتوى جديد طازج من المطبعة</p>
           </div>

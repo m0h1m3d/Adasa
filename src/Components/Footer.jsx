@@ -8,228 +8,183 @@ import {
 import { Link } from "react-router-dom";
 export default function Footer() {
   return (
-    <div className="w-full bg-[#0a0a0a] border-t-[0.1px] border-b-[0.1px] border-neutral-50/20 p-10 text-white flex gap-3 justify-evenly">
-      <div className="flex-col w-100">
-        <div className="flex items-center gap-3">
-          <div className="size-4 p-6 flex justify-center items-center font-bold rounded-2xl text-white text-center bg-linear-to-r from-orange-500 to-orange-600">
-            ع
+    <footer className="relative bg-[#0a0a0a] text-neutral-300 overflow-hidden border-t border-[#262626]">
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-orange-500/5 rounded-full blur-3xl"></div>
+
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+          <div className="lg:col-span-1">
+            <Link className="flex items-center gap-3 mb-6 group" to="/">
+              <div className="w-11 h-11 bg-linear-to-br from-orange-500 to-orange-600 rounded-xl flex items-center justify-center group-hover:scale-105 transition-all duration-300">
+                <span className="text-white font-bold text-xl">ع</span>
+              </div>
+              <span className="text-xl font-bold text-white">عدسة</span>
+            </Link>
+            <p className="text-sm text-neutral-500 mb-6 leading-relaxed">
+              مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين
+              ونصائح عملية لتطوير مهاراتكم.
+            </p>
+            <div className="flex gap-2">
+              <a
+                href="https://twitter.com/adasah"
+                target="_blank"
+                className="w-10 h-10 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110"
+              >
+                <FontAwesomeIcon icon={faXTwitter} />
+              </a>
+              <a
+                href="https://github.com/adasah"
+                target="_blank"
+                className="w-10 h-10 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110"
+              >
+                <FontAwesomeIcon icon={faGithub} />
+              </a>
+              <a
+                href="https://linkedin.com/company/adasah"
+                target="_blank"
+                className="w-10 h-10 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110"
+              >
+                <FontAwesomeIcon icon={faLinkedin} />
+              </a>
+              <a
+                href="https://youtube.com/@adasah"
+                target="_blank"
+                className="w-10 h-10 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110"
+              >
+                <FontAwesomeIcon icon={faYoutube} />
+              </a>
+            </div>
           </div>
-          <h2>عدسة</h2>
-        </div>
-        <p className="text-sm text-neutral-500 mb-6 leading-relaxed w-80 mt-4">
-          مدونة متخصصة في فن التصوير الفوتوغرافي، نشارك معكم أسرار المحترفين
-          ونصائح عملية لتطوير مهاراتكم.
-        </p>
-        <div className="flex w-full gap-4">
-          <FontAwesomeIcon
-            icon={faXTwitter}
-            className="size-20 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer p-3"
-          ></FontAwesomeIcon>
-          <FontAwesomeIcon
-            icon={faGithub}
-            className="size-20 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer p-3"
-          ></FontAwesomeIcon>
-          <FontAwesomeIcon
-            icon={faLinkedin}
-            className="size-20 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer p-3"
-          ></FontAwesomeIcon>
-          <FontAwesomeIcon
-            icon={faYoutube}
-            className="size-20 bg-[#161616] border border-[#262626] hover:bg-linear-to-br hover:from-orange-500 hover:to-orange-600 hover:border-transparent rounded-xl flex items-center justify-center text-neutral-500 hover:text-white transition-all duration-300 hover:scale-110 cursor-pointer p-3"
-          ></FontAwesomeIcon>
-        </div>
-      </div>
-      <div>
-        <h3 class="text-white font-semibold mb-6 flex items-center gap-2">
-          <span class="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
-          استكشف
-        </h3>
-        <ul class="space-y-4">
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              الرئيسية
-            </Link>
-          </li>
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/blog"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              المدونة
-            </Link>
-          </li>
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/about"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              من نحن
-            </Link>
-          </li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-white font-semibold mb-6 flex items-center gap-2">
-          <span class="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
-          التصنيفات
-        </h3>
-        <ul class="space-y-4">
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/blog?category=إضاءة"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              إضاءة
-            </Link>
-          </li>
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/blog?category=بورتريه"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              بورتريه
-            </Link>
-          </li>
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/blog?category=مناظر طبيعية"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              مناظر طبيعية
-            </Link>
-          </li>
-          <li>
-            <Link
-              class="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
-              to="/blog?category=تقنيات"
-              data-discover="true"
-            >
-              <svg
-                class="w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M9 5l7 7-7 7"
-                ></path>
-              </svg>
-              تقنيات
-            </Link>
-          </li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="text-white font-semibold mb-6 flex items-center gap-2">
-          <span class="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
-          ابقى على اطلاع
-        </h3>
-        <p class="text-sm text-neutral-500 mb-4">
-          اشترك للحصول على أحدث المقالات والتحديثات.
-        </p>
-        <form class="space-y-3">
-          <div class="relative">
-            <input
-              placeholder="أدخل بريدك الإلكتروني"
-              class="w-full px-4 py-3 bg-[#161616] border border-[#262626] rounded-xl text-sm text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all duration-300 placeholder-neutral-600"
-              type="email"
-            />
+          <div>
+            <h3 className="text-white font-semibold mb-6 flex items-center gap-2">
+              <span className="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
+              استكشف
+            </h3>
+            <ul className="space-y-4">
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  الرئيسية
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/blog"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  المدونة
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/about"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  من نحن
+                </Link>
+              </li>
+            </ul>
           </div>
-          <button type="submit" class="w-full btn-primary text-sm text-white font-bold text-center mt-2 bg-[#ff6b00] hover:bg-[#ff6b00]/90 hover:-translate-y-1 p-4 rounded-3xl transition-all duration-300 cursor-pointer">
-            اشترك
-          </button>
-        </form>
+          <div>
+            <h3 className="text-white font-semibold mb-6 flex items-center gap-2">
+              <span className="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
+              التصنيفات
+            </h3>
+            <ul className="space-y-4">
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/blog?category=إضاءة"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  إضاءة
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/blog?category=بورتريه"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  بورتريه
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/blog?category=مناظر طبيعية"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  مناظر طبيعية
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-neutral-500 hover:text-orange-500 transition-colors duration-300 flex items-center gap-2 group"
+                  to="/blog?category=تقنيات"
+                >
+                  <i className="fa-solid fa-chevron-right w-4 h-4 opacity-0 -mr-4 group-hover:opacity-100 group-hover:mr-0 transition-all duration-300 text-orange-500 rotate-180"></i>
+                  تقنيات
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 className="text-white font-semibold mb-6 flex items-center gap-2">
+              <span className="w-8 h-0.5 bg-linear-to-r from-orange-500 to-yellow-500 rounded-full"></span>
+              ابقى على اطلاع
+            </h3>
+            <p className="text-sm text-neutral-500 mb-4">
+              اشترك للحصول على أحدث المقالات والتحديثات.
+            </p>
+            <form className="space-y-3">
+              <div className="relative">
+                <input
+                  placeholder="أدخل بريدك الإلكتروني"
+                  className="w-full px-4 py-3 bg-[#161616] border border-[#262626] rounded-xl text-sm text-white focus:outline-none focus:border-orange-500 focus:ring-1 focus:ring-orange-500 transition-all duration-300 placeholder-neutral-600"
+                  type="email"
+                />
+              </div>
+              <button
+                type="submit"
+                className="w-full cursor-pointer transition-all bg-orange-500  py-4 px-8 rounded-4xl text-white font-bold hover:-translate-y-0.5"
+              >
+                اشترك
+              </button>
+            </form>
+          </div>
+        </div>
       </div>
-    </div>
+      <div className="relative border-t border-[#262626]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+            <p className="text-sm text-neutral-600">
+              © 2026 عدسة. صنع بكل{" "}
+              <i className="fa-solid fa-heart text-orange-500"></i> جميع الحقوق
+              محفوظة.
+            </p>
+            <div className="flex gap-6">
+              <Link
+                className="text-sm text-neutral-600 hover:text-orange-500 transition-colors duration-300"
+                to="/privacy"
+              >
+                سياسة الخصوصية
+              </Link>
+              <Link
+                className="text-sm text-neutral-600 hover:text-orange-500 transition-colors duration-300"
+                to="/terms"
+              >
+                شروط الخدمة
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
   );
 }

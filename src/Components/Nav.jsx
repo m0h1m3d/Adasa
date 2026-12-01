@@ -4,7 +4,7 @@ import "./Nav.css";
 export default function Nav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-50 border-b border-transparent">
+    <nav className="fixed top-0 left-0 right-0 z-50 transition-all duration-50 border-b border-transparent bg-[#0a0a0a] ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <Link
@@ -75,7 +75,7 @@ export default function Nav() {
             <NavLink
               className="btn-primary text-sm p-3 bg-[#ff6b00] hover:bg-[#ff6b00]/90 hover:-translate-y-1 transition-all duration-300 rounded-3xl text-white font-bold"
               to="/blog"
-              data-discover="true"
+            
             >
               ابدأ القراءة
             </NavLink>
@@ -97,7 +97,7 @@ export default function Nav() {
                 aria-current="page"
                 className="px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 bg-orange-500/10 text-orange-500 border border-orange-500/30"
                 to="/"
-                data-discover="true"
+              
               >
                 الرئيسية
               </NavLink>
@@ -105,7 +105,7 @@ export default function Nav() {
                 onClick={() => setIsMenuOpen(false)}
                 className="px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 text-neutral-400 hover:bg-[#1a1a1a] hover:text-white"
                 to="/blog"
-                data-discover="true"
+              
               >
                 المدونة
               </NavLink>
@@ -113,7 +113,7 @@ export default function Nav() {
                 onClick={() => setIsMenuOpen(false)}
                 className="px-4 py-3 rounded-xl text-sm font-medium transition-all duration-300 text-neutral-400 hover:bg-[#1a1a1a] hover:text-white"
                 to="/about"
-                data-discover="true"
+              
               >
                 من نحن
               </NavLink>
@@ -121,7 +121,6 @@ export default function Nav() {
                 onClick={() => setIsMenuOpen(false)}
                 className="btn-primary text-white font-bold text-sm text-center mt-2 w-full bg-[#ff6b00] hover:bg-[#ff6b00]/90 hover:-translate-y-1 p-4 rounded-3xl transition-all duration-300"
                 to="/blog"
-                data-discover="true"
               >
                 ابدأ القراءة
               </NavLink>

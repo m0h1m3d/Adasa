@@ -8,11 +8,12 @@ export default function Article({
   readTime,
   title,
   date,
-  excerpt
+  excerpt,
+  link
 }) {
   return (
     <div className="group relative bg-[#161616] rounded-3xl overflow-hidden border border-[#262626] hover:border-orange-500/30 transition-all duration-500">
-      <Link>
+      <Link to={`/blog/${link}`}>
         <div className="grid md:grid-cols-2 gap-0">
           <div className="relative h-72 md:h-100 overflow-hidden">
             <img

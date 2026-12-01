@@ -6,9 +6,9 @@ export default function Discover() {
     <div className="py-24 bg-[#111111] relative border-y border-[#262626]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 flex flex-col items-center">
-          <Pill text={"التصنيفات"} width={'40'}/>
-          <h2 class="text-6xl text-white mb-6">استكشف حسب الموضوع</h2>
-          <p class="text-neutral-500 max-w-lg mx-auto">
+          <Pill text={"التصنيفات"}/>
+          <h2 className="text-6xl text-white mb-6">استكشف حسب الموضوع</h2>
+          <p className="text-neutral-500 max-w-lg mx-auto">
             اعثر على محتوى مصمم حسب اهتماماتك
           </p>
         </div>
